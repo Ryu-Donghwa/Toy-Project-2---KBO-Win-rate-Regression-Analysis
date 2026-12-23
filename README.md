@@ -159,3 +159,6 @@ wRC+는 이미 리그 평균을 100으로 맞춘 지표라 그대로 썼다.
 
 기록의 출처는 [STATIZ](https://statiz.co.kr)다. 재배포 조건을 확인하지 못해 원자료는 싣지 않았다.
 노트북을 다시 실행하려면 [data/README.md](data/README.md)의 파일이 필요하다.
+
+## 도움
+AI CLAUDE와 함께 코드를 진행했다.
